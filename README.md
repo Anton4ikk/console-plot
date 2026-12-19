@@ -2,7 +2,7 @@
 
 [![npm version](https://img.shields.io/npm/v/console-plot.svg)](https://www.npmjs.com/package/console-plot)
 [![npm downloads](https://img.shields.io/npm/dm/console-plot.svg)](https://www.npmjs.com/package/console-plot)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-Ready-blue.svg)](https://www.typescriptlang.org/)
 
 > A lightweight library for drawing console-based graphs from X/Y data with intelligent downsampling and TypeScript support.
@@ -231,4 +231,4 @@ Future enhancements planned for console-plot:
 
 ## 📄 License
 
-MIT © [Anton Bazhenov](https://github.com/Anton4ikk)
+Licensed under the [GNU Affero General Public License v3.0](LICENSE), copyright (c) 2026 Anton Bazhenov.

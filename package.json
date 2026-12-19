@@ -19,5 +19,5 @@
   },
   "keywords": ["console", "plot", "graph", "visualization", "terminal", "chart"],
   "author": "Anton Bazhenov",
-  "license": "MIT"
+  "license": "AGPL-3.0-only"
 }
